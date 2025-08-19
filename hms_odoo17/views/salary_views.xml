@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="view_hospital_salary_tree" model="ir.ui.view">
+        <field name="name">hospital.salary.tree</field>
+        <field name="model">hospital.salary</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="employee_id"/>
+                <field name="amount"/>
+                <field name="date"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_hospital_salary_form" model="ir.ui.view">
+        <field name="name">hospital.salary.form</field>
+        <field name="model">hospital.salary</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="employee_id"/>
+                        <field name="amount"/>
+                        <field name="date"/>
+                        <field name="status"/>
+                        <field name="month"/>
+                        <field name="is_late_payment"/>
+                        <field name="bonus"/>
+                        <field name="total_salary"/>
+
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+
+    <record id="action_hospital_salary" model="ir.actions.act_window">
+        <field name="name">Salary</field>
+        <field name="res_model">hospital.salary</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <menuitem id="menu_hospital_salary" name="Salary" parent="menu_hospital_root"/>
+    <menuitem id="menu_hospital_salary_action"
+              parent="menu_hospital_root"
+              action="action_hospital_salary"/>
+</odoo>

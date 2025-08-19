@@ -1,0 +1,20 @@
+{
+    'name': 'Hospital Management',
+    'version': '1.0',
+    "author": "Ali Abbas",
+    'depends': ['base', 'accountqq'],
+    'category': 'Hospital',
+    'description': 'Simple Hospital Management System',
+    'data': [
+        'security/ir.model.access.csv',
+        'views/bill_views.xml',
+        'views/admin_views.xml',
+        'views/patient_views.xml',
+        'views/doctor_views.xml',
+        'views/employee_views.xml',
+        'views/receptionist_views.xml',
+        'views/salary_views.xml',
+    ],
+    'installable': True,
+    'application': True,
+}

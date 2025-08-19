@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Tree View -->
+    <record id="view_hospital_bill_tree" model="ir.ui.view">
+        <field name="name">hospital.bill.tree</field>
+        <field name="model">hospital.bill</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="patient_id"/>
+                <field name="amount"/>
+                <field name="date"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Form View -->
+    <record id="view_hospital_bill_form" model="ir.ui.view">
+        <field name="name">hospital.bill.form</field>
+        <field name="model">hospital.bill</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="patient_id"/>
+                        <field name="date"/>
+                        <field name="currency"/>
+                        <field name="amount"/>
+                           <field name="medicine"/>
+                        <field name="is_paid"/>
+                         <field name="due_date"/>
+                        <field name="late_fee"/>
+                        <field name="total_amount"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Action -->
+    <record id="action_hospital_bill" model="ir.actions.act_window">
+        <field name="name">Bills</field>
+        <field name="res_model">hospital.bill</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- Menu -->
+    <menuitem id="menu_hospital_bill" name="Bills" parent="menu_hospital_root"/>
+    <menuitem id="menu_hospital_bill_action"
+              parent="menu_hospital_root"
+              action="action_hospital_bill"/>
+</odoo>

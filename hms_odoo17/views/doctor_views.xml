@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_hospital_doctor_tree" model="ir.ui.view">
+        <field name="name">hospital.doctor.tree</field>
+        <field name="model">hospital.doctor</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="specialty"/>
+                <field name="phone"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_hospital_doctor_form" model="ir.ui.view">
+        <field name="name">hospital.doctor.form</field>
+        <field name="model">hospital.doctor</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="gender"/>
+                        <field name="date_of_birth"/>
+                        <field name="age"/>
+                        <field name="specialty"/>
+                        <field name="qualification"/>
+                        <field name="experience_years"/>
+                        <field name="phone"/>
+                        <field name="email"/>
+                        <field name="address"/>
+                        <field name="doctor_id_code"/>
+                        <field name="consultation_fee"/>
+                        <field name="availability"/>
+                        <field name="patients"/>
+                        <field name="total_patients"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+
+    <!-- Action -->
+    <record id="action_hospital_doctor" model="ir.actions.act_window">
+        <field name="name">Doctor</field>
+        <field name="res_model">hospital.doctor</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+    <!-- Menu -->
+    <menuitem id="menu_hospital_doctor" name="Doctor" parent="menu_hospital_root"/>
+
+    <menuitem id="menu_hospital_doctor_action"
+              parent="menu_hospital_root"
+              action="action_hospital_doctor"/>
+</odoo>

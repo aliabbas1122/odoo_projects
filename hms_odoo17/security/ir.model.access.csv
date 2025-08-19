@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_hospital_admin,hospital.admin,model_hospital_admin,,1,1,1,1
+access_hospital_doctor,hospital.doctor,model_hospital_doctor,,1,1,1,1
+access_hospital_patient,hospital.patient,model_hospital_patient,,1,1,1,1
+access_hospital_receptionist,hospital.receptionist,model_hospital_receptionist,,1,1,1,1
+access_hospital_bill,hospital.bill,model_hospital_bill,,1,1,1,1
+access_hospital_employee,hospital.employee,model_hospital_employee,,1,1,1,1
+access_hospital_salary,hospital.salary,model_hospital_salary,,1,1,1,1
